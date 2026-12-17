@@ -35,7 +35,7 @@ Choose an option:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/WiFiManager-CLI.git
+git clone "https://github.com/YOUR-USERNAME/WiFi Manager-CLI.git"
 ```
 
 **2. Navigate to the project directory**
